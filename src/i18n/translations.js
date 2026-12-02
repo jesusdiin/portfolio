@@ -124,6 +124,17 @@ const translations = {
 				],
 			},
 		},
+		projects: {
+			title: 'Projects',
+			subtitle: "Products I've built",
+			badge: 'Early access',
+			viewProject: 'View project',
+			boba: {
+				title: 'Boba & Coffee POS',
+				description:
+					'Cross-platform point of sale for coffee and boba shops: orders, menu, and sales from an Android or iOS device.',
+			},
+		},
 		qualification: {
 			title: 'Qualification',
 			subtitle: 'My personal journey',
@@ -295,6 +306,17 @@ const translations = {
 					'Contenedores con Docker.',
 					'Monitoreo, seguridad y respaldos en producción.',
 				],
+			},
+		},
+		projects: {
+			title: 'Proyectos',
+			subtitle: 'Productos propios',
+			badge: 'Acceso anticipado',
+			viewProject: 'Ver proyecto',
+			boba: {
+				title: 'Boba & Coffee POS',
+				description:
+					'Punto de venta multiplataforma para cafeterías y tiendas de boba: pedidos, menú y ventas desde un dispositivo Android o iOS.',
 			},
 		},
 		qualification: {
