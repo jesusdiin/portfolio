@@ -13,8 +13,9 @@ const PROJECTS = [
 		key: 'boba',
 		icon: 'bx bx-coffee-togo',
 		url: 'https://boba.diino.mx/',
+		playStore: 'https://play.google.com/store/apps/details?id=mx.diino.bobapos',
 		platforms: ['Android', 'iOS'],
-		earlyAccess: true,
+		live: true,
 	},
 ];
 
@@ -34,7 +35,7 @@ const Projects = () => {
 						</div>
 
 						<div className="projects_content">
-							{project.earlyAccess && (
+							{project.live && (
 								<span className="projects_badge">{t('projects.badge')}</span>
 							)}
 							<h3 className="projects_title">{t(`projects.${project.key}.title`)}</h3>
@@ -49,15 +50,28 @@ const Projects = () => {
 								))}
 							</ul>
 
-							<a
-								href={project.url}
-								target="_blank"
-								rel="noopener noreferrer"
-								className="button button--flex projects_button"
-							>
-								{t('projects.viewProject')}
-								<i className="uil uil-arrow-up-right projects_button_icon"></i>
-							</a>
+							<div className="projects_actions">
+								<a
+									href={project.url}
+									target="_blank"
+									rel="noopener noreferrer"
+									className="button button--flex projects_button"
+								>
+									{t('projects.website')}
+									<i className="uil uil-arrow-up-right projects_button_icon"></i>
+								</a>
+								{project.playStore && (
+									<a
+										href={project.playStore}
+										target="_blank"
+										rel="noopener noreferrer"
+										className="button button--flex projects_button projects_button--outline"
+									>
+										<i className="bx bxl-play-store projects_store_icon"></i>
+										{t('projects.googlePlay')}
+									</a>
+								)}
+							</div>
 						</div>
 					</article>
 				))}

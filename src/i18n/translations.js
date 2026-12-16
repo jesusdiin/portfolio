@@ -127,8 +127,9 @@ const translations = {
 		projects: {
 			title: 'Projects',
 			subtitle: "Products I've built",
-			badge: 'Early access',
-			viewProject: 'View project',
+			badge: 'Live',
+			website: 'Website',
+			googlePlay: 'Google Play',
 			boba: {
 				title: 'Boba & Coffee POS',
 				description:
@@ -311,8 +312,9 @@ const translations = {
 		projects: {
 			title: 'Proyectos',
 			subtitle: 'Productos propios',
-			badge: 'Acceso anticipado',
-			viewProject: 'Ver proyecto',
+			badge: 'En producción',
+			website: 'Sitio web',
+			googlePlay: 'Google Play',
 			boba: {
 				title: 'Boba & Coffee POS',
 				description:
