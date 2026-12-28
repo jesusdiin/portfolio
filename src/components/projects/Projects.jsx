@@ -10,9 +10,9 @@ const PLATFORM_ICONS = {
 
 const PROJECTS = [
 	{
-		key: 'boba',
+		key: 'caturra',
 		icon: 'bx bx-coffee-togo',
-		url: 'https://boba.diino.mx/',
+		url: 'https://caturrapos.com/',
 		playStore: 'https://play.google.com/store/apps/details?id=mx.diino.bobapos',
 		platforms: ['Android', 'iOS'],
 		live: true,

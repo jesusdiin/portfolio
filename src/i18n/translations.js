@@ -130,10 +130,10 @@ const translations = {
 			badge: 'Live',
 			website: 'Website',
 			googlePlay: 'Google Play',
-			boba: {
-				title: 'Boba & Coffee POS',
+			caturra: {
+				title: 'Caturra',
 				description:
-					'Cross-platform point of sale for coffee and boba shops: orders, menu, and sales from an Android or iOS device.',
+					'Cross-platform point of sale for coffee shops: orders, menu, and sales from an Android or iOS device.',
 			},
 		},
 		qualification: {
@@ -315,10 +315,10 @@ const translations = {
 			badge: 'En producción',
 			website: 'Sitio web',
 			googlePlay: 'Google Play',
-			boba: {
-				title: 'Boba & Coffee POS',
+			caturra: {
+				title: 'Caturra',
 				description:
-					'Punto de venta multiplataforma para cafeterías y tiendas de boba: pedidos, menú y ventas desde un dispositivo Android o iOS.',
+					'Punto de venta multiplataforma para cafeterías: pedidos, menú y ventas desde un dispositivo Android o iOS.',
 			},
 		},
 		qualification: {
