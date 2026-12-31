@@ -151,6 +151,9 @@ const translations = {
 				{ title: 'Information Technology - TICS', subtitle: 'COBAO - Institute', date: '2016 - 2019' },
 			],
 			experienceItems: [
+				{ title: 'Full Stack Developer', subtitle: 'Farmacias Farmapronto', date: '2025 - Present' },
+				{ title: 'Mobile Developer', subtitle: 'Dendra Energía', date: 'Present' },
+				{ title: 'Full Stack Developer', subtitle: 'Balusar', date: '2025' },
 				{ title: 'Python Developer', subtitle: 'Cayetano Enterprise', date: '2024 - 2025' },
 				{ title: 'IT', subtitle: 'Instituto Euro Americano Juquila', date: '2023 - 2024' },
 				{ title: 'Web Development', subtitle: 'Freelance', date: '2021 - 2023' },
@@ -336,6 +339,9 @@ const translations = {
 				{ title: 'Tecnologías de la Información - TICS', subtitle: 'COBAO - Instituto', date: '2016 - 2019' },
 			],
 			experienceItems: [
+				{ title: 'Desarrollador Full Stack', subtitle: 'Farmacias Farmapronto', date: '2025 - Actualidad' },
+				{ title: 'Desarrollador Mobile', subtitle: 'Dendra Energía', date: 'Actualidad' },
+				{ title: 'Desarrollador Full Stack', subtitle: 'Balusar', date: '2025' },
 				{ title: 'Programador Python', subtitle: 'Cayetano Enterprise', date: '2024 - 2025' },
 				{ title: 'TI', subtitle: 'Instituto Euro Americano Juquila', date: '2023 - 2024' },
 				{ title: 'Desarrollo Web', subtitle: 'Freelance', date: '2021 - 2023' },

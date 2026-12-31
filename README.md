@@ -1,17 +1,31 @@
-# Welcome Personal Portfolio ⚡️ 
+# Jesús Hernández — Personal Portfolio ⚡️
+
+Full Stack Developer based in Oaxaca, Mexico. I build web apps, business
+software, and digital products that solve real-world problems.
+
+To view it live, **[click here](https://jesus.diino.mx/)**
 
 ## Features 📋
 ⚡️ Responsive\
-⚡️ Valid HTML5 & CSS3
+⚡️ Valid HTML5 & CSS3\
+⚡️ English / Spanish (i18n)\
+⚡️ Scroll reveal animations
 
 ## Sections 📚
 ✔️ About me\
 ✔️ Skills\
 ✔️ Services\
-✔️ Portfolio\
+✔️ Projects\
+✔️ Qualification\
 ✔️ Contact
 
-To view a live, **[click here](https://jesushernandez.link/)**
-
 ## Tools Used 🛠️
-* [<b>React Js</b>](https://vitejs.dev/) - Used Vite Js with React.
+* [<b>React</b>](https://react.dev/) + [<b>Vite</b>](https://vitejs.dev/)
+* [<b>EmailJS</b>](https://www.emailjs.com/) — contact form
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
